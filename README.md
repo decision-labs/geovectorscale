@@ -55,7 +55,7 @@ Current approaches use separate indexes:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourorg/pg-geovectorscale.git
+git clone https://github.com/decision-labs/pg-geovectorscale.git
 cd pg-geovectorscale
 
 # Build the extension
@@ -361,8 +361,8 @@ make benchmark
 
 ## Support
 
-- **Issues:** [GitHub Issues](https://github.com/yourorg/pg-geovectorscale/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourorg/pg-geovectorscale/discussions)
+- **Issues:** [GitHub Issues](https://github.com/decision-labs/pg-geovectorscale/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/decision-labs/pg-geovectorscale/discussions)
 - **Documentation:** [Full Documentation](docs/)
 
 ## Version History
